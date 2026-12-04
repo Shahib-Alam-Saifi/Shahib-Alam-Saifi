@@ -83,11 +83,11 @@ I love building projects, learning new technologies and solving real-world probl
 </tr>
 </table>
 
-<img src="https://github-readme-stats.vercel.app/api?username=Shahib-Alam-Saifi&show_icons=true&hide_border=true&bg_color=ffffff&title_color=111111&text_color=444444&icon_color=111111" width="100%"/>
+<img src="./github-stats.svg" width="100%" alt="GitHub Statistics"/>
 
 <br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Shahib-Alam-Saifi&bg_color=ffffff&color=222222&line=555555&point=111111&area=true&hide_border=true&custom_title=Contribution%20Activity" width="100%"/>
+<img src="./activity.svg" width="100%" alt="Contribution Activity"/>
 
 </div>
 
